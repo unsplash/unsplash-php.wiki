@@ -33,7 +33,7 @@ Properties
 
     private array $parameters
 
-All parameters that an endpoint can have
+All parameters that an endpoint can have:
 
 
 
@@ -44,7 +44,7 @@ All parameters that an endpoint can have
 
     private array $acceptedHttpMethod = array('get', 'post', 'put')
 
-List of accepted http action that the application can execute
+List of accepted http actions that the application can execute.
 
 
 
@@ -60,7 +60,7 @@ Methods
 
     \Crew\Unsplash\Category Crew\Unsplash\Category::find(integer $id)
 
-Retrieve the a Category object from the id specified
+Retrieve the Category object from the id specified.
 
 
 
@@ -79,7 +79,7 @@ Retrieve the a Category object from the id specified
 
 Retrieve all the categories on a specific page.
 
-The function retrieve an ArrayObject that contain Category object.
+The function retrieve an ArrayObject that contains Category object.
 
 * Visibility: **public**
 * This method is **static**.
@@ -97,7 +97,7 @@ The function retrieve an ArrayObject that contain Category object.
 
 Retrieve all the photos for a specific category on a specific page.
 
-The function retrieve an ArrayObject that contain Photo object.
+The function retrieve an ArrayObject that contains Photo object.
 
 * Visibility: **public**
 
@@ -112,8 +112,7 @@ The function retrieve an ArrayObject that contain Photo object.
 
     mixed Crew\Unsplash\Endpoint::__construct($parameters)
 
-Construct an new endpoint object and set the parameters
-from an array
+Construct a new endpoint object and set the parameters from an array.
 
 
 
@@ -130,7 +129,7 @@ from an array
 
     void Crew\Unsplash\Endpoint::update(array $parameters)
 
-Merge the old parameters with the new one
+Merge the old parameters with the new one.
 
 
 
@@ -147,7 +146,7 @@ Merge the old parameters with the new one
 
     mixed Crew\Unsplash\Endpoint::__get(string $key)
 
-Magic method to retrieve a specific parameter in the parameters array
+Magic method to retrieve a specific parameter in the parameters array.
 
 
 
@@ -164,9 +163,9 @@ Magic method to retrieve a specific parameter in the parameters array
 
     string Crew\Unsplash\Endpoint::__callStatic(string $method, array $arguments)
 
-Validate if the http method is accepted and send a http request to it.
+Validate if the http method is accepted and send an http request to it.
 
-Retrieve error from the request and throw a new error
+Retrieve error from the request and throw a new error.
 
 * Visibility: **public**
 * This method is **static**.
@@ -202,7 +201,7 @@ Retrieve error from the request and throw a new error
 
     boolean Crew\Unsplash\Endpoint::isGoodRequest(\Crew\Unsplash\GuzzleHttp\Psr7\Response $response)
 
-Retrieve the response status code and determine if the request was a success or not
+Retrieve the response status code and determine if the request was a success or not.
 
 
 
@@ -220,7 +219,7 @@ Retrieve the response status code and determine if the request was a success or 
 
     string Crew\Unsplash\Endpoint::getErrorMessage(\Crew\Unsplash\GuzzleHttp\Psr7\Response $response)
 
-Retrieve the error message in the body
+Retrieve the error message in the body.
 
 
 
