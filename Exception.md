@@ -24,8 +24,9 @@ Methods
 
     mixed Crew\Unsplash\Exception::__construct(array $message, integer $code, \Crew\Unsplash\Exception|null $previous)
 
-Override the constructor to accept an array instead of a string
-We than transform the array into a string
+Override the constructor to accept an array instead of a string.
+
+We then transform the array into a string.
 
 
 
@@ -43,7 +44,7 @@ We than transform the array into a string
 
     array Crew\Unsplash\Exception::getArray()
 
-Retrieve the array of errors
+Retrieve the array of errors.
 
 
 
