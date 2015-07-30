@@ -22,7 +22,7 @@ Properties
 
     public string $authorizationHeader = 'Bearer'
 
-The basic authorization header is a bearer token
+The basic authorization header is a bearer token.
 
 
 
@@ -33,7 +33,7 @@ The basic authorization header is a bearer token
 
     public array $scopes = array('public')
 
-Define the default scope of the wrapper
+Define the default scope of the wrapper.
 
 
 
@@ -48,7 +48,7 @@ Methods
 
     string Crew\Unsplash\Provider::urlAuthorize()
 
-Define the authorize url
+Define the authorize url.
 
 
 
@@ -61,7 +61,7 @@ Define the authorize url
 
     string Crew\Unsplash\Provider::urlAccessToken()
 
-Define the access token url
+Define the access token url.
 
 
 
@@ -74,7 +74,7 @@ Define the access token url
 
     string Crew\Unsplash\Provider::urlUserDetails(\League\OAuth2\Client\Token\AccessToken $token)
 
-Define the current user details url
+Define the current user details url.
 
 
 
