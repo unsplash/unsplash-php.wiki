@@ -64,7 +64,7 @@ Methods
 
     string Crew\Unsplash\Connection::getConnectionUrl($scopes)
 
-Retrieve the url that generate the authorization code
+Retrieve the url that generates the authorization code.
 
 
 
@@ -80,7 +80,7 @@ Retrieve the url that generate the authorization code
 
     \Crew\Unsplash\League\OAuth2\Client\Token\AccessToken Crew\Unsplash\Connection::generateToken(string $code)
 
-Generate a new access token object from an authorization code
+Generate a new access token object from an authorization code.
 
 
 
@@ -96,7 +96,7 @@ Generate a new access token object from an authorization code
 
     mixed Crew\Unsplash\Connection::setToken(\League\OAuth2\Client\Token\AccessToken $token)
 
-Set a new access token to the connection object
+Set a new access token to the connection object.
 
 
 
@@ -114,8 +114,8 @@ Set a new access token to the connection object
 
 Refresh an expired token from the refresh token.
 
-Generate a new AccessToken object from the stdClass provide
-by the getAccessToken method
+Generate a new AccessToken object from the stdClass provided
+by the getAccessToken method.
 
 * Visibility: **public**
 
@@ -126,11 +126,11 @@ by the getAccessToken method
 
     String Crew\Unsplash\Connection::getAuthorizationToken()
 
-Generate the authorization string pass in the header
+Generate the authorization string pass in the header.
 Validate if a token is linked to the connection object.
 
 Use the client id if it's not the case.
-The method also refresh the acces token if it's expired
+The method also refreshes the access token if it's expired.
 
 * Visibility: **public**
 
