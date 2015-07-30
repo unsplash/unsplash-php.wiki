@@ -44,7 +44,7 @@ All parameters that an endpoint can have
 
     private array $acceptedHttpMethod = array('get', 'post', 'put')
 
-List of accepted http action that the application can execute
+List of accepted http actions that the application can execute.
 
 
 
@@ -60,7 +60,7 @@ Methods
 
     \Crew\Unsplash\User Crew\Unsplash\User::find(string $username)
 
-Retrieve the a User object from the username specified
+Retrieve the User object from the username specified.
 
 
 
@@ -94,7 +94,7 @@ The function retrieve an ArrayObject that contain Photo object.
 
     \Crew\Unsplash\User Crew\Unsplash\User::current()
 
-Retrieve the a User object of the connect user.
+Retrieve the User object of the connected user.
 
 
 
@@ -108,7 +108,7 @@ Retrieve the a User object of the connect user.
 
     void Crew\Unsplash\Endpoint::update(array $parameters)
 
-Merge the old parameters with the new one
+Merge the old parameters with the new one.
 
 
 
@@ -125,8 +125,8 @@ Merge the old parameters with the new one
 
     mixed Crew\Unsplash\Endpoint::__construct($parameters)
 
-Construct an new endpoint object and set the parameters
-from an array
+Construct a new endpoint object and set the parameters
+from an array.
 
 
 
@@ -143,7 +143,7 @@ from an array
 
     mixed Crew\Unsplash\Endpoint::__get(string $key)
 
-Magic method to retrieve a specific parameter in the parameters array
+Magic method to retrieve a specific parameter in the parameters array.
 
 
 
@@ -216,7 +216,7 @@ Retrieve the response status code and determine if the request was a success or 
 
     string Crew\Unsplash\Endpoint::getErrorMessage(\Crew\Unsplash\GuzzleHttp\Psr7\Response $response)
 
-Retrieve the error message in the body
+Retrieve the error message in the body.
 
 
 
