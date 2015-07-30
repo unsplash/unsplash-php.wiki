@@ -134,7 +134,7 @@ Methods
 
     integer Crew\Unsplash\ArrayObject::totalPages()
 
-Total page for this call
+Total page for this call.
 
 
 
@@ -147,7 +147,7 @@ Total page for this call
 
     integer Crew\Unsplash\ArrayObject::currentPage()
 
-Current page number base on the Link header
+Current page number base on the Link header.
 
 
 
@@ -160,7 +160,7 @@ Current page number base on the Link header
 
     array Crew\Unsplash\ArrayObject::getPages()
 
-Retrive array contrain all pages for each position
+Retrieve array containing all pages for each position.
 
 
 
@@ -173,10 +173,10 @@ Retrive array contrain all pages for each position
 
     array Crew\Unsplash\ArrayObject::generatePages()
 
-Return an array with containing the page number for all position
-last, previous, next, first
+Return an array containing the page number for all positions:
+last, previous, next, first.
 If the page number for a specific position doesn't exist (i.e it is the current page),
-the position will return null
+the position will return null.
 
 
 
